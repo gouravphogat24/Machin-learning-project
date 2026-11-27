@@ -1,0 +1,13 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+# Large real datasets should not be pushed to GitHub (licences differ)
+data/raw/*
+!data/raw/.gitkeep
+# Trained models are reproducible with `python train.py`.
+# Remove the next line if you WANT to commit the demo models.
+models/*.joblib
